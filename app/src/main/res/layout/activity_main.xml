@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Qadamlarni ko'rsatish uchun TextView -->
+    <TextView
+        android:id="@+id/stepsTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Шаги: 0"
+        android:textSize="24sp"
+        android:layout_gravity="center" />
+
+    <!-- ScrollView ichida Statistika -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/statsTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Statistics will appear here."
+            android:textSize="18sp"
+            android:layout_gravity="start|top"
+            android:layout_marginTop="20dp"
+            android:padding="10dp"/>
+
+    </ScrollView>
+
+</LinearLayout>
